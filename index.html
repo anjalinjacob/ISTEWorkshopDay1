@@ -10,7 +10,7 @@
             font-family: Arial, Helvetica, sans-serif;
             text-align: center;
         }
-        h1{
+        h1, h2{
             color: violet;
         }
         img{
@@ -19,24 +19,87 @@
         p{
             color: turquoise;
         }
+        table{
+            margin: 20px auto;
+            width: 60%;
+            border-collapse: collapse;
+            background-color: lavender;
+        }
+        th, td{
+            border: 1px solid black;
+            padding: 10px;
+            color: hotpink;
+        }
+        th{
+            background-color: lightslategray;
+            color:beige;
+        }
+        form{
+            margin-top: 20px;
+        }
+        input{
+            width: 100px;
+            padding: 5px;
+            margin: 5px 0;
+            border: 1px solid black;
+            border-radius: 5px;
+            color: ghostwhite;
+        }
+        button{
+            padding: 10px 20px;
+            background-color: indigo;
+            color: white;
+        }
+        label{
+            color: tomato;
+        }
+
     </style>
 </head>
 <body>
-    <div class="card1">
-  <H1> Hello World</H1>  
-  <p> This is my first website</p>
-  <img src="https://img.freepik.com/free-photo/little-cat-sitting-grass_1150-17019.jpg?semt=ais_hybrid&w=740&q=80">
-  <a href="https://www.istembcet-nexora.in">click here</a>
+  <div class="card1">
+    <H1> Hello World</H1>  
+    <p> This is my first website</p>
+    <img src="https://img.freepik.com/free-photo/little-cat-sitting-grass_1150-17019.jpg?semt=ais_hybrid&w=740&q=80">
+    <a href="https://www.istembcet-nexora.in">click here</a>
+  </div>
+  <div class="card2">
+    <H1>Welcome</H1>  
+    <p> This is my first web development project</p>
+    <img src="https://img.freepik.com/free-psd/hand-drawn-coffee-illustration_23-2150795456.jpg?semt=ais_hybrid&w=740&q=80">
+    <a href="https://www.istembcet-nexora.in">click here</a>
+    <ul>
+        <li>java</li>
+        <li>python</li>
+    </ul>
+    <ol>
+        <li>chemistry</li>
+        <li>physics</li>
+    </ol>
   </div>
   <div>
-     <h2>C</h2>
+     <h2>Course Details</h2>
+     <table>
+        <tr></tr>
+            <th>Subject</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>Learning</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>Learning</td>
+        </tr>
+     </table>
   </div>
   <div>
-    <h2>contact me</h2>
+    <h2>Contact Me</h2>
     <form>
         <label>Name</label><br>
         <input type="text"><br><br>
-        <label>password</label><br>
+        <label>Password</label><br>
         <input type="password"><br><br>
         <button type="submit">Login</button>
     </form>
